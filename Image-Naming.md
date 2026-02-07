@@ -1,5 +1,3 @@
-# Image Name Guideline
-
 ## General Guideline
 
 OV-5.0-pre1-2-ga03cdf1-dirty-CB2-CH70.img.gz
